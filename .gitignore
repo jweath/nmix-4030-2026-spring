@@ -1,0 +1,10 @@
+.DS_Store
+**/.DS_Store
+
+DerivedData/
+build/
+xcuserdata/
+*.xcuserstate
+
+# SwiftPM (in case you add packages)
+.build/
